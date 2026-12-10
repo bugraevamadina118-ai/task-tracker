@@ -1,0 +1,27 @@
+task-tracker/
+├── prisma/
+│   ├── schema.prisma
+│   └── migrations/
+│       └── 20261210_init/
+│           └── migration.sql
+├── src/
+│   ├── app.js
+│   ├── server.js
+│   ├── config/
+│   │   ├── prisma.js
+│   │   └── swagger.js
+│   ├── middleware/
+│   │   ├── auth.js
+│   │   └── errorHandler.js
+│   └── routes/
+│       ├── auth.routes.js
+│       ├── project.routes.js
+│       └── task.routes.js
+├── tests/
+│   └── api.test.js
+├── .env
+├── .gitignore
+├── Dockerfile
+├── docker-compose.yml
+├── package.json
+└── README.md
